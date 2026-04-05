@@ -13,7 +13,7 @@ const menuData = [
         salt: 0.01,
         ingredients: 'Кава арабіка 100%, вода',
         allergens: '—',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/coffee/espresso.png'
     },
     {
         id: 2,
@@ -28,7 +28,7 @@ const menuData = [
         salt: 0.01,
         ingredients: 'Кава арабіка 100%, вода',
         allergens: '—',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/coffee/americano.png'
     },
     {
         id: 3,
@@ -43,7 +43,7 @@ const menuData = [
         salt: 0.07,
         ingredients: 'Кава арабіка 100%, молоко коров\'яче пастеризоване',
         allergens: 'Молоко',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/coffee/capuccino.png'
     },
     {
         id: 4,
@@ -58,7 +58,7 @@ const menuData = [
         salt: 0.08,
         ingredients: 'Кава арабіка 100%, молоко коров\'яче пастеризоване',
         allergens: 'Молоко',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/coffee/latte_classic.png'
     },
     {
         id: 5,
@@ -73,7 +73,7 @@ const menuData = [
         salt: 0.18,
         ingredients: 'Кава арабіка 100%, молоко коров\'яче пастеризоване, сироп ванільний (цукор, вода, натуральний ароматизатор)',
         allergens: 'Молоко',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/coffee/latte_vanilla.png'
     },
     {
         id: 6,
@@ -88,7 +88,7 @@ const menuData = [
         salt: 0.09,
         ingredients: 'Кава арабіка 100%, молоко коров\'яче пастеризоване',
         allergens: 'Молоко',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/coffee/flat_white.png'
     },
     {
         id: 7,
@@ -103,7 +103,7 @@ const menuData = [
         salt: 0.1,
         ingredients: 'Кава арабіка 100%, молоко коров\'яче пастеризоване, сироп шоколадний (цукор, какао, вода), вершки збиті',
         allergens: 'Молоко',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/coffee/mocha_coffee.png'
     },
     {
         id: 8,
@@ -118,7 +118,7 @@ const menuData = [
         salt: 0.07,
         ingredients: 'Кава арабіка 100%, вершки 33% (молоко), мед натуральний',
         allergens: 'Молоко',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/coffee/raff_coffee.png'
     },
     {
         id: 9,
@@ -133,7 +133,7 @@ const menuData = [
         salt: 0.01,
         ingredients: 'Кава арабіка 100%, вода фільтрована, лід',
         allergens: '—',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/coffee/cold_coffee.png'
     },
     {
         id: 10,
@@ -148,7 +148,7 @@ const menuData = [
         salt: 0.06,
         ingredients: 'Молоко коров\'яче пастеризоване, порошок матча (зелений чай церемоніального ґатунку)',
         allergens: 'Молоко',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/coffee/matcha_latte.png'
     },
 
     // ================= Снеки =================
@@ -165,7 +165,7 @@ const menuData = [
         salt: 0.4,
         ingredients: 'Кешью (40%), мигдаль (35%), волоський горіх (25%), сіль морська',
         allergens: 'Горіхи (кешью, мигдаль, волоський горіх)',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/snacks/nuts_mix.png'
     },
     {
         id: 12,
@@ -180,7 +180,7 @@ const menuData = [
         salt: 0.3,
         ingredients: 'Вівсяна мука, ізолят сироваткового білка, шоколадна глазур (какао, цукор, масло), мед, сіль',
         allergens: 'Молоко, Злаки з глютеном (овес)',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/snacks/chocolate_bar.png'
     },
     {
         id: 13,
@@ -195,7 +195,7 @@ const menuData = [
         salt: 0.02,
         ingredients: 'Чорнослив (30%), курага (30%), родзинки (25%), фінік (15%)',
         allergens: '—',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/snacks/dried_fruits.png'
     },
     {
         id: 14,
@@ -210,7 +210,7 @@ const menuData = [
         salt: 1.2,
         ingredients: 'Картопля, олія соняшникова, сіль морська',
         allergens: '—',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/snacks/potato_chips.png'
     },
     {
         id: 15,
@@ -225,7 +225,7 @@ const menuData = [
         salt: 0.9,
         ingredients: 'Кукурудза для попкорну, цукор, вершкове масло, сіль морська',
         allergens: 'Молоко',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/snacks/popcorn_caramel.png'
     },
     {
         id: 16,
@@ -240,7 +240,7 @@ const menuData = [
         salt: 1.5,
         ingredients: 'Борошно пшеничне, сир чеддер (17%), масло вершкове, сіль, розпушувач',
         allergens: 'Злаки з глютеном (пшениця), Молоко',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/snacks/crackers_cheese.png'
     },
     {
         id: 17,
@@ -255,7 +255,7 @@ const menuData = [
         salt: 0.5,
         ingredients: 'Насіння гарбуза, олія соняшникова, сіль морська',
         allergens: '—',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/snacks/pumpkin_seeds.png'
     },
     {
         id: 18,
@@ -270,7 +270,7 @@ const menuData = [
         salt: 0.1,
         ingredients: 'Вівсяні пластівці, журавлина сушена, насіння чіа, мед, олія кокосова',
         allergens: 'Злаки з глютеном (овес)',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/snacks/cranberry_bar.png'
     },
     {
         id: 50,
@@ -285,7 +285,7 @@ const menuData = [
         salt: 1,
         ingredients: 'Рис, водорості норі (5%), соєвий соус, сіль морська',
         allergens: 'Соя',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/snacks/rice_crackers.png'
     },
     {
         id: 51,
@@ -300,7 +300,7 @@ const menuData = [
         salt: 1.3,
         ingredients: 'Кукурудзяне борошно, олія соняшникова, паприка копчена, сіль морська',
         allergens: '—',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/snacks/corn_sticks.png'
     },
 
     // ================= Власне виробництво =================
@@ -317,7 +317,7 @@ const menuData = [
         salt: 0.45,
         ingredients: 'Хліб цільнозерновий, авокадо, яйце куряче, лимонний сік, сіль морська, перець чорний, мікрозелень',
         allergens: 'Злаки з глютеном (пшениця), Яйця',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/own/avocado_toast.png'
     },
     {
         id: 20,
@@ -332,7 +332,7 @@ const menuData = [
         salt: 0.3,
         ingredients: 'Сир кисломолочний 5%, яйце куряче, борошно пшеничне, цукор, ягоди лісові (суниця, чорниця), сметана 20%',
         allergens: 'Молоко, Яйця, Злаки з глютеном (пшениця)',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/own/syrniky.png'
     },
     {
         id: 21,
@@ -347,7 +347,7 @@ const menuData = [
         salt: 0.12,
         ingredients: 'Вівсяні пластівці, молоко коров\'яче, банан, мед натуральний, кориця, сіль',
         allergens: 'Молоко, Злаки з глютеном (овес)',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/own/oatmeal.png'
     },
     {
         id: 22,
@@ -362,7 +362,7 @@ const menuData = [
         salt: 0.1,
         ingredients: 'Вівсяні пластівці, мигдаль, мед, олія кокосова, йогурт грецький 5%, суниця, чорниця',
         allergens: 'Молоко, Злаки з глютеном (овес), Горіхи (мигдаль)',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/own/granola.png'
     },
     {
         id: 23,
@@ -377,7 +377,7 @@ const menuData = [
         salt: 0.8,
         ingredients: 'Яйця курячі, хліб тостовий, шинка варена, вершкове масло, жовток яєчний, лимонний сік, сіль',
         allergens: 'Яйця, Злаки з глютеном (пшениця), Молоко',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/own/eggs_benedict.png'
     },
     {
         id: 24,
@@ -392,7 +392,7 @@ const menuData = [
         salt: 0.25,
         ingredients: 'Борошно пшеничне, молоко, яйце куряче, вершкове масло, цукор, сіль, полуниця, вершки збиті',
         allergens: 'Злаки з глютеном (пшениця), Молоко, Яйця',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/own/strawberry_crepes.png'
     },
     {
         id: 25,
@@ -407,7 +407,7 @@ const menuData = [
         salt: 0.3,
         ingredients: 'Кіноа, перець болгарський, цукіні, цибуля червона, паста тахіні, лимонний сік, оливкова олія, кінза',
         allergens: 'Кунжут (тахіні)',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/own/kinoa_bowl.png'
     },
     {
         id: 26,
@@ -422,7 +422,7 @@ const menuData = [
         salt: 0.6,
         ingredients: 'Філе курки, рис бурий, авокадо, соус теріякі (соєвий соус, мед, імбир), кунжут, цибуля зелена',
         allergens: 'Соя, Кунжут',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/own/salmon_bowl.png'
     },
     {
         id: 52,
@@ -437,7 +437,7 @@ const menuData = [
         salt: 0.7,
         ingredients: 'Яйця курячі, шпинат свіжий, сир фета (молоко), олія вершкова, прованські трави, сіль, перець',
         allergens: 'Яйця, Молоко',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/own/omelette.png'
     },
     {
         id: 53,
@@ -452,7 +452,7 @@ const menuData = [
         salt: 1,
         ingredients: 'Багет пшеничний, сир вершковий (молоко), лосось слабосолений, каперси, кріп, лимонна цедра',
         allergens: 'Злаки з глютеном (пшениця), Молоко, Риба (лосось)',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/own/salmon_toast.png'
     },
 
     // ================= Десерти =================
@@ -469,7 +469,7 @@ const menuData = [
         salt: 0.45,
         ingredients: 'Сир вершковий (молоко), печиво пісочне (борошно пшеничне, масло, цукор), яйця курячі, вершки, цукор, ваніль, ягоди',
         allergens: 'Молоко, Яйця, Злаки з глютеном (пшениця)',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/desserts/cheesecake.png'
     },
     {
         id: 28,
@@ -484,7 +484,7 @@ const menuData = [
         salt: 0.1,
         ingredients: 'Маскарпоне (молоко), жовток яєчний, цукор, печиво савоярді (борошно пшеничне, яйця, цукор), еспресо, какао',
         allergens: 'Молоко, Яйця, Злаки з глютеном (пшениця)',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/desserts/tiramisu.png'
     },
     {
         id: 29,
@@ -499,7 +499,7 @@ const menuData = [
         salt: 0.25,
         ingredients: 'Темний шоколад 70%, вершкове масло, яйця курячі, цукор, борошно пшеничне, морозиво ванільне (молоко)',
         allergens: 'Молоко, Яйця, Злаки з глютеном (пшениця)',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/desserts/chocolate_fondant.png'
     },
     {
         id: 30,
@@ -514,7 +514,7 @@ const menuData = [
         salt: 0.06,
         ingredients: 'Вершки 33% (молоко), молоко, цукор, желатин, ваніль стручкова, ягоди, цукор',
         allergens: 'Молоко',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/desserts/panna_cotta.png'
     },
     {
         id: 31,
@@ -529,7 +529,7 @@ const menuData = [
         salt: 0.3,
         ingredients: 'Темний шоколад 70%, вершкове масло, яйця курячі, цукор, борошно пшеничне, горіхи пекан',
         allergens: 'Молоко, Яйця, Злаки з глютеном (пшениця), Горіхи (пекан)',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/desserts/brownie.png'
     },
     {
         id: 32,
@@ -544,7 +544,7 @@ const menuData = [
         salt: 0.4,
         ingredients: 'Борошно пшеничне, чорниця (20%), цукор, яйця курячі, молоко, олія соняшникова, розпушувач, ваніль',
         allergens: 'Злаки з глютеном (пшениця), Яйця, Молоко',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/desserts/muffin.png'
     },
     {
         id: 33,
@@ -559,7 +559,7 @@ const menuData = [
         salt: 0.2,
         ingredients: 'Борошно пшеничне, яйця курячі, вершкове масло, вершки 33%, цукор, темний шоколад, ваніль',
         allergens: 'Злаки з глютеном (пшениця), Яйця, Молоко',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/desserts/eclair.png'
     },
     {
         id: 34,
@@ -574,7 +574,7 @@ const menuData = [
         salt: 0.08,
         ingredients: 'Вершки 33% (молоко), жовтки яєчні, цукор, стручок ванілі',
         allergens: 'Молоко, Яйця',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/desserts/creme_brulee.png'
     },
     {
         id: 54,
@@ -589,7 +589,7 @@ const menuData = [
         salt: 0.12,
         ingredients: 'Молоко, вершки 33%, цукор, жовтки яєчні, ваніль (або какао / полунична пюре залежно від вибору)',
         allergens: 'Молоко, Яйця, Злаки з глютеном (пшениця — вафельний конус)',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/desserts/ice_cream.png'
     },
     {
         id: 55,
@@ -604,7 +604,7 @@ const menuData = [
         salt: 0.25,
         ingredients: 'Борошно пшеничне, вершкове масло (молоко), цукор, яйця курячі, лимонний сік, лимонна цедра, цукрова пудра',
         allergens: 'Злаки з глютеном (пшениця), Молоко, Яйця',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/desserts/lemon_tart.png'
     },
 
     // ================= Здорове харчування =================
@@ -621,7 +621,7 @@ const menuData = [
         salt: 0.03,
         ingredients: 'Шпинат свіжий, огірок, яблуко зелене, лимонний сік, імбир свіжий, вода кокосова',
         allergens: '—',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/healthy/green_smoothie.png'
     },
     {
         id: 36,
@@ -636,7 +636,7 @@ const menuData = [
         salt: 0.05,
         ingredients: 'Суниця, чорниця, банан, молоко рослинне вівсяне, насіння чіа, гранола, мед',
         allergens: 'Злаки з глютеном (овес)',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/healthy/smoothie_bowl.png'
     },
     {
         id: 37,
@@ -651,7 +651,7 @@ const menuData = [
         salt: 0.01,
         ingredients: 'Кавун, диня, полуниця, виноград зелений, ківі (сезонний склад може змінюватись)',
         allergens: '—',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/healthy/fruit_plate.png'
     },
     {
         id: 38,
@@ -666,7 +666,7 @@ const menuData = [
         salt: 0.1,
         ingredients: 'Молоко вівсяне, банан, паста арахісова, протеїн сироватковий, мед, лід',
         allergens: 'Злаки з глютеном (овес), Арахіс, Молоко',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/healthy/protein_smoothie.png'
     },
     {
         id: 39,
@@ -681,7 +681,7 @@ const menuData = [
         salt: 0.7,
         ingredients: 'Лосось слабосолений, рис для суші, авокадо, огірок, паста міссо (соя), кунжут, нгорі',
         allergens: 'Риба (лосось), Соя, Кунжут',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/healthy/chicken_bowl.png'
     },
     {
         id: 40,
@@ -696,7 +696,7 @@ const menuData = [
         salt: 0.8,
         ingredients: 'Томати, огірок, сир фета (молоко), оливки каламата, цибуля червона, перець болгарський, оливкова олія, орегано',
         allergens: 'Молоко',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/healthy/greek_salad.png'
     },
     {
         id: 41,
@@ -711,7 +711,7 @@ const menuData = [
         salt: 0.04,
         ingredients: 'Молоко мигдальне, шпинат, банан заморожений, порошок матча, мед, лід',
         allergens: 'Горіхи (мигдаль)',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/healthy/matcha_smoothie.png'
     },
     {
         id: 56,
@@ -726,7 +726,7 @@ const menuData = [
         salt: 0.04,
         ingredients: 'Насіння чіа, молоко кокосове, манго свіже, кокосова стружка, мед, ваніль',
         allergens: '—',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/healthy/chia_pudding.png'
     },
     {
         id: 57,
@@ -741,7 +741,7 @@ const menuData = [
         salt: 0.35,
         ingredients: 'Гарбуз, нут консервований, шпинат, паста тахіні (кунжут), лимонний сік, оливкова олія, кмин, куркума',
         allergens: 'Кунжут',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/healthy/pumpkin_bowl.png'
     },
     {
         id: 58,
@@ -756,7 +756,7 @@ const menuData = [
         salt: 0.02,
         ingredients: 'Манго, ананас, банан, куркума, імбир, сік апельсину, лід',
         allergens: '—',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/healthy/tropical_smoothie.png'
     },
 
     // ================= Випічка =================
@@ -773,7 +773,7 @@ const menuData = [
         salt: 0.8,
         ingredients: 'Борошно пшеничне, вершкове масло 82.5% (молоко), молоко, яйця, цукор, дріжджі, сіль',
         allergens: 'Злаки з глютеном (пшениця), Молоко, Яйця',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/bakery/crossiant.png'
     },
     {
         id: 43,
@@ -788,7 +788,7 @@ const menuData = [
         salt: 0.7,
         ingredients: 'Борошно пшеничне, вершкове масло (молоко), паста шоколадно-горіхова (горіхи фундук, какао, цукор, молоко), яйця, цукор, дріжджі',
         allergens: 'Злаки з глютеном (пшениця), Молоко, Яйця, Горіхи (фундук)',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/bakery/chocolate_croissant.png'
     },
     {
         id: 44,
@@ -803,7 +803,7 @@ const menuData = [
         salt: 0.5,
         ingredients: 'Борошно пшеничне, молоко, яйця, вершкове масло, цукор, кориця, сир вершковий, цукрова пудра, ваніль',
         allergens: 'Злаки з глютеном (пшениця), Молоко, Яйця',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/bakery/cinnamon_roll.png'
     },
     {
         id: 45,
@@ -818,7 +818,7 @@ const menuData = [
         salt: 0.6,
         ingredients: 'Борошно пшеничне, вершкове масло (молоко), малиновий джем (малина, цукор), яйця, цукор, дріжджі, сіль',
         allergens: 'Злаки з глютеном (пшениця), Молоко, Яйця',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/bakery/darnish_pastry.png'
     },
     {
         id: 46,
@@ -833,7 +833,7 @@ const menuData = [
         salt: 0.35,
         ingredients: 'Борошно пшеничне, цукор, яйця курячі, вершкове масло, лимонна цедра, лимонний сік, цукрова пудра',
         allergens: 'Злаки з глютеном (пшениця), Яйця, Молоко',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/bakery/lemon_cake.png'
     },
     {
         id: 47,
@@ -848,7 +848,7 @@ const menuData = [
         salt: 0.2,
         ingredients: 'Борошно пшеничне, яблука (40%), вершкове масло (молоко), родзинки, волоський горіх, цукор, кориця, цукрова пудра',
         allergens: 'Злаки з глютеном (пшениця), Молоко, Горіхи (волоський горіх)',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/bakery/apple_strudel.png'
     },
     {
         id: 48,
@@ -863,7 +863,7 @@ const menuData = [
         salt: 1.1,
         ingredients: 'Борошно пшеничне, вода, оливкова олія, оливки каламата, розмарин свіжий, дріжджі, сіль морська',
         allergens: 'Злаки з глютеном (пшениця)',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/bakery/foccacia.png'
     },
     {
         id: 49,
@@ -878,7 +878,7 @@ const menuData = [
         salt: 0.5,
         ingredients: 'Борошно пшеничне, молоко, яйця, вершкове масло, цукор коричневий, кориця, мигдаль рублений',
         allergens: 'Злаки з глютеном (пшениця), Молоко, Яйця, Горіхи (мигдаль)',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/bakery/walnut_bun.png'
     },
     {
         id: 59,
@@ -893,7 +893,7 @@ const menuData = [
         salt: 0.9,
         ingredients: 'Борошно пшеничне, вода, дріжджі, сіль, сир вершковий (молоко), огірок свіжий, кріп, цибуля зелена',
         allergens: 'Злаки з глютеном (пшениця), Молоко',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/bakery/bagel.png'
     },
     {
         id: 60,
@@ -908,6 +908,6 @@ const menuData = [
         salt: 0.2,
         ingredients: 'Борошно пшеничне, вершкове масло (молоко), цукор, яйця курячі, вишня кисла (35%), крохмаль',
         allergens: 'Злаки з глютеном (пшениця), Молоко, Яйця',
-        image: 'img/CatalogPage.png'
+        image: 'img/byte_bar_images/bakery/cherry_pie.png'
     }
 ];
